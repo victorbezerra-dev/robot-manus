@@ -341,9 +341,14 @@ emergency stop, and review under the ethical and regulatory rules for medical de
 
 ## Authors
 
-- **João Victor Bezerra da Silva**
-- **Adriano Estevam Couto**
-- **Hilary Sashenka Feitoza Martinez**
+The degrees and courses below are from the Federal Institute of Rondônia (*Instituto Federal de Rondônia*,
+IFRO), a public education institution in Brazil.
+
+- **João Victor Bezerra da Silva**: bachelor's degree in Control and Automation Engineering and
+  technical diploma in Informatics
+- **Adriano Estevam Couto**: bachelor's degree in Control and Automation Engineering
+- **Hilary Sashenka Feitoza Martinez**: technical diploma in Building Construction (*Edificações*) and
+  undergraduate student in Control and Automation Engineering
 
 ## Citation
 
