@@ -157,6 +157,18 @@ and the average speed is limited to 180°/s.
 
 *The Omniaxon EEG device used in the project, with its numbered electrodes and reference (R).*
 
+![The robotic hand and forearm with its tendons and green servo pulleys, wired through a breadboard to the Raspberry Pi](docs/images/robotic-hand.jpg)
+
+*The robotic hand: servos in the forearm pull the tendons that move the fingers, and a breadboard connects them to the Raspberry Pi.*
+
+<img src="docs/images/robotic-arm.jpg" alt="The full robotic arm seen from the other side, with the servo wires going to the breadboard" width="420">
+
+*The full arm and the servo wiring.*
+
+![The robotic hand open on the left and with its fingers flexed on the right, next to the Raspberry Pi](docs/images/hand-poses.jpg)
+
+*The hand open (left) and with its fingers flexed (right), next to the Raspberry Pi.*
+
 ## Getting started
 
 You need [Node.js](https://nodejs.org) 18 or later and a recent version of Chrome, Edge or Firefox.
