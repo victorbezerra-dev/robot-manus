@@ -345,10 +345,10 @@ The degrees and courses below are from the Federal Institute of Rondônia (*Inst
 IFRO), a public education institution in Brazil.
 
 - **João Victor Bezerra da Silva**: bachelor's degree in Control and Automation Engineering and
-  technical diploma in Informatics
+  technical diploma in Information Technology (*Técnico em Informática*)
 - **Adriano Estevam Couto**: bachelor's degree in Control and Automation Engineering
-- **Hilary Sashenka Feitoza Martinez**: technical diploma in Building Construction (*Edificações*) and
-  undergraduate student in Control and Automation Engineering
+- **Hilary Sashenka Feitoza Martinez**: technical diploma in Building Construction
+  (*Técnico em Edificações*) and undergraduate student in Control and Automation Engineering
 
 ## Citation
 
