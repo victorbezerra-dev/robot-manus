@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this project or build on its ideas, please cite it as below."
+type: software
+title: "RobotManus: a robotic hand controlled by eye gestures and EEG alpha rhythm"
+authors:
+  - given-names: "João Victor Bezerra"
+    name-particle: "da"
+    family-names: "Silva"
+  - given-names: "Adriano Estevam"
+    family-names: "Couto"
+  - given-names: "Hilary Sashenka Feitoza"
+    family-names: "Martinez"
+license: GPL-3.0-only
+repository-code: "https://github.com/victorbezerra-dev/robot-manus"
+keywords:
+  - brain-computer interface
+  - EEG
+  - alpha rhythm
+  - eye gestures
+  - robotic hand
+  - assistive technology
