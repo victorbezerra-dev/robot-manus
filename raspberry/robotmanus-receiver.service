@@ -1,0 +1,15 @@
+[Unit]
+Description=RobotManus - receptor de comandos
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/robotmanus
+ExecStart=/usr/bin/python3 /home/pi/robotmanus/receiver.py
+Restart=always
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
