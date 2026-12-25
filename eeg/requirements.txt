@@ -1,0 +1,5 @@
+pylsl
+scipy
+numpy
+matplotlib
+websockets>=13
