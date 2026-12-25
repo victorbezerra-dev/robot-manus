@@ -1,0 +1,8 @@
+node_modules/
+dist/
+app/public/mediapipe/
+__pycache__/
+.pytest_cache/
+.venv/
+*.log
+.env*
