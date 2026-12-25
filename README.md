@@ -350,6 +350,14 @@ IFRO), a public education institution in Brazil.
 - **Hilary Sashenka Feitoza Martinez**: technical diploma in Building Construction
   (*Técnico em Edificações*) and undergraduate student in Control and Automation Engineering
 
+### Professors
+
+We thank the IFRO professors who were part of this project:
+
+- **José Diogo Forte de Oliveira Luna**
+- **Kariston Dias Alves**
+- **Rafael Pissinati de Souza**
+
 ## Citation
 
 If you use this project or build on its ideas, please cite it. GitHub's **Cite this repository** button
