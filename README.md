@@ -19,10 +19,7 @@ Federal Institute of Rondônia (IFRO), Porto Velho Calama Campus**, in Porto Vel
 
 ## Demo
 
-<!-- VIDEO: edit this file on GitHub and drag the .mp4 here, or replace the line below with:
-[![Watch the demo](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://youtu.be/VIDEO_ID) -->
-
-*Demo video coming soon.*
+[![Watch the demo](docs/demo-play.png)](https://www.youtube.com/shorts/M6EKdq-_f7A)
 
 ## Contents
 
