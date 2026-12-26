@@ -13,13 +13,13 @@ Federal Institute of Rondônia (IFRO), Porto Velho Calama Campus**, in Porto Vel
 > This is a research prototype, not a medical device. Accuracy and reliability have not been
 > measured. Do not use it with a prosthesis attached to a person's body.
 
-![RobotManus interface: the selected and confirmed movements, the command history, and the EEG panel with the filtered signal, the alpha ratio and the spectrum](docs/images/demo-play.png)
+![RobotManus interface: the selected and confirmed movements, the command history, and the EEG panel with the filtered signal, the alpha ratio and the spectrum](docs/images/app.png)
 
 *The web interface confirming movements by EEG. When the eyes close, the filtered signal grows, the alpha ratio rises above the dashed threshold, and the selected movement (yellow) is confirmed (green). This screenshot uses a synthetic EEG signal and the hand simulator.*
 
 ## Demo
 
-[![Watch the demo](docs/demo-play.png)](https://www.youtube.com/shorts/M6EKdq-_f7A)
+[![Watch the demo](docs/images/demo-play.png)](https://www.youtube.com/shorts/M6EKdq-_f7A)
 
 ## Contents
 
